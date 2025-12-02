@@ -1,0 +1,272 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <title>Fitness Club Website</title> 
+ 
+    <style> 
+        body { 
+            margin: 0; 
+            font-family: Arial; 
+            background: #f4f4f4; 
+        } 
+ 
+        /* Header */ 
+        header { 
+            background: #1ca64c; 
+            color: white; 
+            text-align: center; 
+            padding: 25px; 
+        } 
+ 
+        /* Navigation */ 
+        nav { 
+            background: #16873d; 
+            text-align: center; 
+            padding: 12px; 
+        } 
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            margin: 0 15px; 
+            font-size: 17px; 
+        } 
+ 
+        /* Container */ 
+        .container { 
+            width: 90%; 
+            max-width: 900px; 
+            margin: auto; 
+            padding: 20px 0; 
+        } 
+ 
+        /* Section Title */ 
+        h2 { 
+            border-left: 5px solid #1ca64c; 
+            padding-left: 10px; 
+        } 
+ 
+        /* Cards */ 
+        .card { 
+            background: white; 
+            padding: 15px; 
+            margin: 15px 0; 
+            border-radius: 8px; 
+        } 
+ 
+        /* Table */ 
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin-top: 10px; 
+        } 
+        th, td { 
+            padding: 10px; 
+            border-bottom: 1px solid #ddd; 
+        } 
+ 
+        /* Trainers */ 
+        .trainer { 
+            display: flex; 
+            gap: 15px; 
+            margin-top: 10px; 
+        } 
+        .trainer img { 
+            width: 120px; 
+            height: 120px; 
+            border-radius: 8px; 
+            object-fit: cover; 
+        } 
+ 
+        /* Membership Plans */ 
+        .plans { 
+            display: flex; 
+            gap: 10px; 
+            flex-wrap: wrap; 
+        } 
+        .plan-box { 
+            background: white; 
+            padding: 15px; 
+            width: 30%; 
+            min-width: 250px; 
+            border-radius: 8px; 
+            border-left: 5px solid #16873d; 
+        } 
+        .price { 
+            font-size: 22px; 
+            color: #16873d; 
+            font-weight: bold; 
+        } 
+ 
+        /* Blog */ 
+        .blog-post { 
+            background: white; 
+            padding: 12px; 
+            margin: 10px 0; 
+            border-radius: 6px; 
+        } 
+ 
+        /* Contact Form */ 
+        .contact input, 
+        .contact textarea, 
+        .contact select, 
+        .contact button { 
+            width: 100%; 
+            padding: 10px; 
+            margin-top: 8px; 
+            border-radius: 6px; 
+            border: 1px solid gray; 
+        } 
+        .contact button { 
+            background: #1ca64c; 
+            color: white; 
+            border: none; 
+            cursor: pointer; 
+        } 
+ 
+        footer { 
+            text-align: center; 
+            padding: 15px; 
+            color: #555; 
+            margin-top: 30px; 
+        } 
+    </style> 
+</head> 
+ 
+<body> 
+ 
+    <!-- Header --> 
+    <header> 
+        <h1>FitPulse Fitness Club</h1> 
+        <p>Strength • Cardio • Yoga • Health</p> 
+    </header> 
+ 
+    <!-- Navigation --> 
+    <nav> 
+        <a href="#classes">Classes</a> 
+        <a href="#trainers">Trainers</a> 
+        <a href="#plans">Membership</a> 
+        <a href="#blog">Fitness Tips</a> 
+        <a href="#contact">Contact</a> 
+    </nav> 
+ 
+    <div class="container"> 
+ 
+        <!-- Classes Section --> 
+        <section id="classes" class="card"> 
+            <h2>Weekly Class Schedule</h2> 
+ 
+            <table> 
+                <tr><th>Day</th><th>Time</th><th>Class</th><th>Trainer
+ </th></tr> 
+                <tr><td>Monday</td><td>6:00 
+AM</td><td>Yoga</td><td>Anjali</td></tr> 
+                <tr><td>Tuesday</td><td>7:00 
+AM</td><td>HIIT</td><td>Rohit</td></tr> 
+                <tr><td>Wednesday</td><td>6:00 
+PM</td><td>Zumba</td><td>Meera</td></tr> 
+                <tr><td>Thursday</td><td>6:30 PM</td><td>Strength 
+Training</td><td>Vikram</td></tr> 
+                <tr><td>Friday</td><td>7:00 
+AM</td><td>Cardio</td><td>Rohit</td></tr> 
+            </table> 
+        </section> 
+ 
+        <!-- Trainers --> 
+        <section id="trainers" class="card"> 
+            <h2>Our Trainers</h2> 
+ 
+            <div class="trainer"> 
+                <img src="Screenshot 2025-11-26 002546.png" /> 
+                <div> 
+                    <h3>Anjali Sharma</h3> 
+                    <p>Yoga & Mobility Coach</p> 
+                </div> 
+            </div> 
+ 
+            <div class="trainer"> 
+                <img src="Screenshot 2025-11-26 002628.png" /> 
+                <div> 
+                    <h3>Rohit Kumar</h3> 
+                    <p>Strength & Conditioning Expert</p> 
+                </div> 
+            </div> 
+ 
+            <div class="trainer"> 
+                <img src="Screenshot 2025-11-26 002546.png" /> 
+                <div> 
+                    <h3>Meera Patel</h3> 
+                    <p>Zumba & Cardio Specialist</p> 
+                </div> 
+            </div> 
+        </section> 
+ 
+        <!-- Membership Plans --> 
+        <section id="plans"> 
+            <h2>Membership Plans</h2> 
+ 
+            <div class="plans"> 
+ 
+                <div class="plan-box"> 
+                    <h3>Monthly Plan</h3> 
+                    <p class="price">₹1,499</p> 
+                    <p>Gym + 8 Classes</p> 
+                </div> 
+ 
+                <div class="plan-box"> 
+                    <h3>Quarterly Plan</h3> 
+                    <p class="price">₹3,999</p> 
+                    <p>Gym + Unlimited Classes</p> 
+                </div> 
+ 
+                <div class="plan-box"> 
+                    <h3>Yearly Plan</h3> 
+                    <p class="price">₹11,499</p> 
+                    <p>Full Access + Free Nutrition Plan</p> 
+                </div> 
+ 
+            </div> 
+        </section> 
+ 
+        <!-- Blog --> 
+        <section id="blog" class="card"> 
+            <h2>Fitness Tips & Articles</h2> 
+ 
+            <div class="blog-post"> 
+                <h3>5 Best Warm-up Exercises</h3> 
+                <p>Helps reduce injuries and improves workout 
+performance.</p> 
+            </div> 
+ 
+            <div class="blog-post"> 
+                <h3>How to Build a Workout Routine</h3> 
+                <p>Balance strength, cardio and flexibility training.</p> 
+            </div> 
+        </section> 
+ 
+        <!-- Contact --> 
+        <section id="contact" class="card contact"> 
+            <h2>Contact & Join Us</h2> 
+ 
+            <input type="text" placeholder="Your Name" /> 
+            <input type="email" placeholder="Email Address" /> 
+            <input type="text" placeholder="Phone Number" /> 
+ 
+            <select> 
+                <option>Select Class</option> 
+                <option>Yoga</option> 
+                <option>HIIT</option> 
+                <option>Zumba</option> 
+                <option>Strength Training</option> 
+            </select> 
+ 
+            <textarea placeholder="Your Message" rows="4"></textarea> 
+ 
+            <button>Send</button> 
+        </section> 
+</div> 
+<footer> 
+© FitPulse Fitness Club 2025 — All Rights Reserved 
+</footer> 
+</body> 
+</html> 
